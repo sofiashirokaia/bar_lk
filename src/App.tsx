@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import {
   Bell, MessageCircle, House, Layers3, CalendarDays, UsersRound,
   UserRound, Clock3, MapPin, Coins, GraduationCap, ChevronRight,
@@ -123,11 +123,11 @@ export default function App() {
   const [active, setActive] = useState<Section>('Главная');
   const [menuOpen, setMenuOpen] = useState(false);
 
-  useState(() => {
+  useEffect(() => {
     const handler = (event: Event) => setActive((event as CustomEvent<Section>).detail);
     window.addEventListener('navigate', handler);
     return () => window.removeEventListener('navigate', handler);
-  });
+  }, []);
 
   return (
     <div className="app-shell">
