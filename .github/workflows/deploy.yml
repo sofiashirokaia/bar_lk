@@ -10,9 +10,11 @@ permissions:
   pages: write
   id-token: write
 
+# Use a unique group so this deployment cannot collide with GitHub's
+# automatically-created "pages build and deployment" workflow.
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: bar-lk-pages-deploy
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -34,6 +36,7 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
+
   deploy:
     environment:
       name: github-pages
