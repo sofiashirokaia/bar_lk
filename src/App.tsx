@@ -18,7 +18,7 @@ function Dashboard({go}:{go:(s:Section)=>void}){
    <div className="identity"><div><p className="eyebrow">ПРОФИЛЬ СОТРУДНИКА <span>• ACTIVE</span></p><h1>Ильяз<br/><em>Салихов</em></h1><div className="role"><GraduationCap/> ТРЕНЕР</div></div><div className="age-card"><div><CalendarDays/><span><small>СТАЖ</small><strong>4 года</strong></span></div><i/><div><Flame/><span><small>ИГРОВОЙ ВОЗРАСТ</small><strong>48 лет</strong></span></div></div></div>
    <div className="progress-card"><div className="progress-head"><div className="level"><small>УРОВЕНЬ</small><strong>48</strong></div><div className="xp">92 350 <small>/ 96 000 XP</small></div></div><div className="progress-track"><div/></div><div className="progress-foot"><span>ДО СЛЕДУЮЩЕГО УРОВНЯ</span><b>96%</b></div></div>
    <div className="cards">
-    <button className="tile shift" onClick={()=>go('Расписание')}><div className="tile-head"><CalendarDays/><b>Ближайшая смена</b><ArrowUpRight/></div><div className="shift-detail"><p><CalendarDays/>14 декабря, пн</p><p><Clock3/>08:00 — 21:00</p><p><MapPin/>HQ!</p></div><div className="tile-index">01 / SCHEDULE</div></button>
+    <button className="tile shift" onClick={()=>go('Расписание')}><div className="tile-head"><CalendarDays/><b>Ближайшая смена</b><ArrowUpRight/></div><div className="shift-detail"><p><CalendarDays/>14 декабря, пн</p><p><Clock3/>08:00 — 21:00</p><p><MapPin/>Зорге (3-я Хорошёвская, 21к1, м. Октябрьское поле / м. Зорге)</p></div><div className="tile-index">01 / SCHEDULE</div></button>
     <div className="tile rate"><div className="tile-head"><Coins/><b>Текущая ставка</b></div><div className="rate-value">420 <small>₽/час</small></div><div className="rate-note">ИНДИВИДУАЛЬНЫЕ УСЛОВИЯ</div><div className="rate-mark">₽</div></div>
     <button className="tile trainees" onClick={()=>go('Наставничество')}><div className="tile-head"><UsersRound/><b>Мои стажёры</b><ArrowUpRight/></div><div className="tile-bottom"><strong>03</strong><span>сотрудника<br/>в обучении</span><div className="avatars"><i>А</i><i>Д</i><i>Е</i></div></div></button>
     <button className="tile exams" onClick={()=>go('Наставничество')}><div className="tile-head"><ClipboardCheck/><b>Аттестации</b><ArrowUpRight/></div><div className="tile-bottom"><strong>02</strong><span>запланированы</span></div><div className="exam-stripe"/></button>
@@ -35,7 +35,7 @@ const shifts = [
  ['11 декабря, пт','Зорге','08:00–20:00','done'],
  ['12 декабря, сб','Выходной','—','off'],
  ['13 декабря, вс','Выходной','—','off'],
- ['14 декабря, пн','HQ!','08:00–21:00','next'],
+ ['14 декабря, пн','Зорге (3-я Хорошёвская, 21к1, м. Октябрьское поле / м. Зорге)','08:00–21:00','next'],
  ['15 декабря, вт','Зорге','08:00–20:00','upcoming'],
  ['16 декабря, ср','Зорге','08:00–20:00','upcoming'],
  ['17 декабря, чт','Зорге','08:00–20:00','upcoming'],
