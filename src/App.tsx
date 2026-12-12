@@ -6,7 +6,7 @@ const items: {label: Section; icon: typeof House}[] = [
   {label:'Главная',icon:House},{label:'Навыки',icon:Layers3},{label:'Расписание',icon:CalendarDays},{label:'Наставничество',icon:UsersRound}
 ];
 
-function Pattern(){return <div className="pattern" aria-hidden="true"><span>◖◗ ◉ ◖◗ ◉ ◖◗ ◉ ◖◗ ◉ ◖◗ ◉ ◖◗ ◉ ◖◗ ◉ ◖◗ ◉ ◖◗ ◉ ◖◗ ◉</span></div>}
+function Pattern(){return <div className="pattern" aria-hidden="true" />}
 function Nav({active,onSelect}:{active:Section;onSelect:(s:Section)=>void}){
  return <><nav className="nav-list">{items.map(({label,icon:Icon})=><button key={label} className={active===label?'nav-link selected':'nav-link'} onClick={()=>onSelect(label)}><Icon/><span>{label}</span><i/></button>)}<div className="nav-rule"/><button className={active==='Профиль'?'nav-link selected':'nav-link'} onClick={()=>onSelect('Профиль')}><UserRound/><span>Профиль</span></button></nav></>
 }
